@@ -2,6 +2,20 @@
    1. GLOBAL RESETS & FONTS
    Ensures consistent spacing across all browsers.
    =================================================== */
+:root {
+    --page-bg: #f8fbff;
+    --text-color: #0f4bb6;
+    --navbar-bg: #0f4bb6;
+    --navbar-border: rgba(15, 75, 182, 0.35);
+    --card-bg: rgba(15, 75, 182, 0.08);
+    --card-border: rgba(15, 75, 182, 0.2);
+    --card-hover: rgba(15, 75, 182, 0.16);
+    --accent-gold: #d4af37;
+    --button-bg: #0f4bb6;
+    --button-hover: #153e8c;
+    --navbar-text: #ffffff;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -10,8 +24,8 @@
 
 body {
     font-family: 'Montserrat', sans-serif;
-    background-color: #1a1a1a; /* Dark theme background */
-    color: #ffffff;            /* Global text color */
+    background-color: var(--page-bg); /* Light theme background */
+    color: var(--text-color);            /* Global text color */
     line-height: 1.6;          /* Improves readability of text */
 }
 
@@ -25,8 +39,8 @@ body {
     padding: 10px 50px; /* Reduced padding for a sleeker look */
     display: flex;
     align-items: center;
-    background-color: #7b74bc; /* Solid purple to match your button */
-    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    background-color: var(--navbar-bg); /* Blue navbar */
+    border-bottom: 2px solid var(--navbar-border);
     z-index: 1000;
 }
 
@@ -43,7 +57,7 @@ body {
 .nav-brand {
     font-size: 1.8rem;
     font-weight: 800;
-    color: #ffffff;
+    color: var(--navbar-text);
     text-decoration: none;
     letter-spacing: 1px;
     text-transform: uppercase; /* Matches your screenshot */
@@ -57,7 +71,7 @@ body {
 }
 
 .nav-links a {
-    color: #ffffff;
+    color: var(--navbar-text);
     text-decoration: none;
     font-weight: 700;
     font-size: 1rem;
@@ -65,7 +79,7 @@ body {
 }
 
 .nav-links a:hover {
-    color: #e0e0e0; /* Subtle light grey on hover */
+    color: var(--accent-gold); /* Golden hover accent */
 }
 
 /* Logo styling - Filter REMOVED to show original colors */
@@ -96,11 +110,11 @@ body {
 
 /* Glassmorphism frame around the campus image */
 .window-frame {
-    border: 2px solid #7b74bc;
+    border: 2px solid var(--navbar-bg);
     border-radius: 25px;
     padding: 10px;
     position: relative;
-    background: rgba(255,255,255,0.05); /* Semi-transparent background */
+    background: rgba(248, 251, 255, 0.75); /* Light glass background */
 }
 
 .campus-img {
@@ -115,13 +129,14 @@ body {
     margin-bottom: 15px;
     text-decoration: underline;
     text-underline-offset: 10px; /* Space between text and the underline */
+    color: var(--text-color);
 }
 
 /* Call to Action (CTA) Button */
 .cta-button {
     display: inline-block;
     padding: 15px 50px;
-    background: #7b74bc;
+    background: var(--button-bg);
     color: white;
     text-decoration: none;
     border-radius: 50px;      /* Fully rounded corners */
@@ -131,7 +146,7 @@ body {
 
 .cta-button:hover {
     transform: translateY(-5px); /* Moves button up slightly on hover */
-    background: #8e87d4;         /* Lightens the purple color */
+    background: var(--button-hover);
 }
 
 /* ===================================================
@@ -144,7 +159,7 @@ body {
 }
 
 .menu-header h1 { 
-    color: #7b74bc; 
+    color: var(--text-color); 
     font-size: 3rem; 
 }
 
@@ -161,20 +176,20 @@ body {
 
 /* Individual Dashboard Cards */
 .menu-card {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(123, 116, 188, 0.2);
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
     border-radius: 20px;
     padding: 35px;
     text-decoration: none;
-    color: white;
+    color: var(--text-color);
     text-align: center;
     transition: 0.3s ease;
 }
 
 .menu-card:hover {
     transform: translateY(-10px);    /* Lift effect */
-    border-color: #7b74bc;          /* Changes border to solid purple */
-    background: rgba(123, 116, 188, 0.1); /* Subtle purple tint */
+    border-color: var(--navbar-bg);          /* Changes border to solid blue */
+    background: var(--card-hover); /* Subtle blue tint */
 }
 
 /* Styling for the Emojis/Icons inside cards */
@@ -192,7 +207,7 @@ body {
     flex-direction: column;    /* Stacks title and map vertically */
     align-items: center;       /* Centers items horizontally */
     justify-content: center;   /* Centers items vertically */
-    background: linear-gradient(180deg, #1a1a1a 0%, #121212 100%);
+    background: linear-gradient(180deg, #f8fbff 0%, #e3efff 100%);
 }
 
 .map-container {
@@ -203,7 +218,7 @@ body {
 
 .map-title {
     font-size: 2.5rem;
-    color: #7b74bc;
+    color: var(--navbar-bg);
     margin-bottom: 40px;
     font-weight: 800;
 }
@@ -1009,15 +1024,11 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: #222;
-    padding: 15px 20px;
-    border-radius: 12px;
-    margin-bottom: 10px;
-    border: 1px solid #333;
-}
-
-/* --- MOBILE BREAKPOINT --- */
-@media (max-width: 600px) {
+        background: #f1f7ff;
+        padding: 15px 20px;
+        border-radius: 12px;
+        margin-bottom: 10px;
+        border: 1px solid rgba(15, 75, 182, 0.15);
     .navbar {
         height: auto;
         padding: 15px 20px;
@@ -1045,6 +1056,124 @@ body {
     .rate-select {
         width: 100%; /* Make the dropdown easy to tap with a thumb */
     }
+}
+
+/* ===================================================
+   7. WHITE / BLUE / GOLD OVERLAY THEME
+   Ensures older dark/purple rules are updated site-wide.
+   =================================================== */
+:root {
+    --page-bg: #f8fbff;
+    --page-surface: #eef5ff;
+    --page-surface-strong: #dbe9ff;
+    --text-color: #111827;
+    --brand-blue: #0f4bb6;
+    --brand-blue-dark: #0b3d91;
+    --brand-gold: #d4af37;
+    --border-soft: rgba(15, 75, 182, 0.18);
+    --shadow-soft: 0 15px 40px rgba(15, 75, 182, 0.08);
+}
+
+body {
+    background: var(--page-bg) !important;
+    color: var(--text-color) !important;
+}
+
+.navbar {
+    background: var(--brand-blue) !important;
+    border-color: rgba(15, 75, 182, 0.35) !important;
+    color: white !important;
+}
+
+.nav-links a:hover,
+.nav-links a:focus,
+.nav-brand,
+.menu-header h1,
+.section-title,
+.explore-header h1,
+.card-content h2,
+.menu-header h1,
+.h1,
+.h2 {
+    color: var(--brand-blue) !important;
+}
+
+.menu-card,
+.themed-card,
+.day-card,
+.explore-card,
+.action-card,
+.experience-box,
+.exp-card,
+.food-item,
+.table-frame,
+.card-footer-box,
+.feedback-input-box,
+.dash-card {
+    background: var(--page-surface) !important;
+    border: 1px solid var(--border-soft) !important;
+    box-shadow: var(--shadow-soft) !important;
+    color: var(--text-color) !important;
+}
+
+.cta-button,
+.back-pill,
+.open-pill,
+.buy-now-pill,
+.nav-booking-link,
+.btn-back,
+.action-card .buy-now-pill,
+.rate-select,
+button,
+input[type="submit"],
+input[type="button"] {
+    background: var(--brand-blue) !important;
+    color: white !important;
+    border-color: var(--brand-blue-dark) !important;
+}
+
+.cta-button:hover,
+.back-pill:hover,
+.open-pill:hover,
+.buy-now-pill:hover,
+.nav-booking-link:hover,
+.btn-back:hover,
+button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background: var(--brand-blue-dark) !important;
+    color: white !important;
+}
+
+.nav-links a:hover,
+.badge,
+.avg-text,
+.admin-link,
+.highlight,
+.status-badge,
+.pulse-dot {
+    color: var(--brand-gold) !important;
+}
+
+.table-frame,
+.transport-table th,
+.transport-table td {
+    border-color: var(--border-soft) !important;
+}
+
+.transport-table th {
+    background: var(--brand-blue) !important;
+    color: white !important;
+}
+
+.transport-table tr:hover {
+    background: rgba(15, 75, 182, 0.08) !important;
+}
+
+.card-body i,
+.experience-grid::-webkit-scrollbar-thumb {
+    background: var(--brand-blue) !important;
+}
 
     .day-grid {
         grid-template-columns: 1fr 1fr; /* Two columns for days on mobile */

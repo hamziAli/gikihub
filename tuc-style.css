@@ -1,8 +1,19 @@
 :root {
-    --primary-purple: #a29bfe;
-    --dark-purple: #6c5ce7;
-    --nav-gradient: linear-gradient(135deg, #6c5ce7 0%, #4834d4 100%);
-    --bg-dark: #0f0c29; /* Deep cosmic blue/dark purple */
+    --page-bg: #f8fbff;
+    --surface: #eef4ff;
+    --surface-strong: #dbe9ff;
+    --text-color: #0f4bb6;
+    --navbar-bg: #0f4bb6;
+    --navbar-border: rgba(15, 75, 182, 0.35);
+    --card-bg: rgba(15, 75, 182, 0.08);
+    --card-border: rgba(15, 75, 182, 0.2);
+    --card-hover: rgba(15, 75, 182, 0.14);
+    --accent-gold: #d4af37;
+    --button-bg: #0f4bb6;
+    --button-hover: #0b3d91;
+    --navbar-text: #ffffff;
+    --dark-purple: #0f4bb6;
+    --nav-gradient: linear-gradient(135deg, #0f4bb6 0%, #0b3d91 100%);
 }
 
 * {
@@ -13,9 +24,9 @@
 
 body {
     font-family: 'Montserrat', sans-serif;
-    background: radial-gradient(circle at center, #24243e 0%, #0f0c29 100%);
-    color: white;
-    height: 100vh;
+    background-color: var(--page-bg);
+    color: var(--text-color);
+    min-height: 100vh;
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -30,7 +41,7 @@ body {
 }
 
 .nav-brand {
-    color: white;
+    color: var(--navbar-text);
     text-decoration: none;
     font-weight: 800;
     font-size: 1.2rem;
@@ -62,7 +73,7 @@ body {
 
 .icon-box {
     font-size: 3rem;
-    color: var(--primary-purple);
+    color: var(--navbar-bg);
     margin-bottom: 20px;
     animation: float 3s ease-in-out infinite;
 }
@@ -72,14 +83,15 @@ h1 {
     font-weight: 900;
     margin-bottom: 15px;
     letter-spacing: -1px;
+    color: var(--text-color);
 }
 
 .highlight {
-    color: var(--primary-purple);
+    color: var(--accent-gold);
 }
 
 p {
-    color: #ccc;
+    color: var(--text-color);
     font-size: 1rem;
     margin-bottom: 30px;
     line-height: 1.6;
@@ -89,12 +101,12 @@ p {
 .status-badge {
     display: inline-flex;
     align-items: center;
-    background: rgba(108, 92, 231, 0.2);
+    background: rgba(15, 75, 182, 0.15);
     padding: 8px 20px;
     border-radius: 50px;
     font-size: 0.8rem;
     font-weight: 600;
-    color: var(--primary-purple);
+    color: var(--accent-gold);
     margin-bottom: 30px;
 }
 
@@ -112,7 +124,7 @@ p {
 .btn-back {
     display: block;
     text-decoration: none;
-    color: white;
+    color: var(--navbar-text);
     background: var(--nav-gradient);
     padding: 12px 25px;
     border-radius: 12px;

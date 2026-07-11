@@ -1,6 +1,22 @@
 /* ===================================================
    1. GLOBAL & NAVBAR (Matches your Main Theme)
    =================================================== */
+:root {
+    --page-bg: #f8fbff;
+    --surface: #eef4ff;
+    --surface-strong: #dbe9ff;
+    --text-color: #0f4bb6;
+    --navbar-bg: #0f4bb6;
+    --navbar-border: rgba(15, 75, 182, 0.35);
+    --card-bg: rgba(15, 75, 182, 0.08);
+    --card-border: rgba(15, 75, 182, 0.2);
+    --card-hover: rgba(15, 75, 182, 0.14);
+    --accent-gold: #d4af37;
+    --button-bg: #0f4bb6;
+    --button-hover: #0b3d91;
+    --navbar-text: #ffffff;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -9,8 +25,8 @@
 
 body {
     font-family: 'Montserrat', sans-serif;
-    background-color: #1a1a1a;
-    color: #ffffff;
+    background-color: var(--page-bg);
+    color: var(--text-color);
 }
 
 .navbar {
@@ -18,7 +34,7 @@ body {
     top: 0;
     width: 100%;
     height: 80px;
-    background-color: #7b74bc;
+    background-color: var(--navbar-bg);
     display: flex;
     align-items: center;
     padding: 0 50px;
@@ -38,7 +54,7 @@ body {
 .nav-brand {
     font-size: 1.6rem;
     font-weight: 800;
-    color: #ffffff !important;
+    color: var(--navbar-text) !important;
     text-decoration: none !important;
 }
 
@@ -49,7 +65,7 @@ body {
 }
 
 .nav-links a {
-    color: #ffffff !important;
+    color: var(--navbar-text) !important;
     text-decoration: none !important;
     font-weight: 700;
     font-size: 0.85rem;
@@ -78,7 +94,7 @@ body {
 .menu-header h1 {
     font-size: 3rem;
     font-weight: 800;
-    color: #7b74bc;
+    color: var(--navbar-bg);
 }
 
 .utility-grid {
@@ -88,8 +104,8 @@ body {
 }
 
 .themed-card {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(123, 116, 188, 0.2);
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid var(--card-border);
     border-radius: 35px;
     display: flex;
     flex-direction: column;
@@ -99,8 +115,8 @@ body {
 
 .themed-card:hover {
     transform: translateY(-8px);
-    border-color: #7b74bc;
-    background: rgba(123, 116, 188, 0.08);
+    border-color: var(--navbar-bg);
+    background: rgba(15, 75, 182, 0.12);
 }
 
 .card-body {
@@ -110,13 +126,14 @@ body {
 
 .card-body i {
     font-size: 2.8rem;
-    color: #7b74bc;
+    color: var(--navbar-bg);
     margin-bottom: 10px;
 }
 
 .card-body h2 {
     font-size: 1.5rem;
     text-transform: uppercase;
+    color: var(--text-color);
 }
 
 /* IMAGE FIXES */
@@ -131,7 +148,7 @@ body {
 
 /* DARK INSET BOX (The "Society Updates" Inset) */
 .card-footer-box {
-    background: #141414; /* Deep dark black inset */
+    background: var(--surface);
     margin: 0 15px 15px 15px;
     padding: 25px 15px;
     border-radius: 25px;
@@ -144,7 +161,7 @@ body {
 }
 
 .card-footer-box p {
-    color: #b3b3b3;
+    color: var(--text-color);
     font-size: 0.9rem;
     margin-bottom: 20px;
     line-height: 1.5;
@@ -154,8 +171,8 @@ body {
 .open-pill {
     display: inline-block;
     padding: 10px 35px;
-    border: 2px solid #7b74bc;
-    color: #7b74bc;
+    border: 2px solid var(--text-color);
+    color: var(--text-color);
     text-decoration: none !important;
     border-radius: 50px;
     font-weight: 700;
@@ -165,7 +182,7 @@ body {
 }
 
 .open-pill:hover {
-    background: #7b74bc;
+    background: var(--text-color);
     color: #ffffff;
 }
 
@@ -176,15 +193,15 @@ body {
 }
 
 .back-pill {
-    background: #7b74bc;
-    color: white;
+    background: var(--button-bg);
+    color: var(--navbar-text);
     padding: 18px 50px;
     border-radius: 100px;
     border: none;
     font-weight: 800;
     cursor: pointer;
     text-transform: uppercase;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    box-shadow: 0 10px 20px rgba(15, 75, 182, 0.2);
 }
 /* --- CONTAINER SETTINGS --- */
 .details-container {

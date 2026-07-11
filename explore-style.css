@@ -1,10 +1,19 @@
-/* --- Variables --- */
+/* --- Theme Variables --- */
 :root {
-    --primary-purple: #a29bfe;
-    --dark-purple: #7b74bc;
-    --bg-dark: #121212;
-    --card-bg: #1e1e1e;
-    --nav-purple: rgba(108, 92, 231, 0.2); /* Transparent purple for glass effect */
+    --page-bg: #f8fbff;
+    --surface: #eef4ff;
+    --surface-strong: #dbe9ff;
+    --text-color: #0f4bb6;
+    --navbar-bg: #0f4bb6;
+    --navbar-border: rgba(15, 75, 182, 0.35);
+    --card-bg: rgba(15, 75, 182, 0.08);
+    --card-border: rgba(15, 75, 182, 0.2);
+    --card-hover: rgba(15, 75, 182, 0.14);
+    --accent-gold: #d4af37;
+    --button-bg: #0f4bb6;
+    --button-hover: #0b3d91;
+    --primary-purple: #0f4bb6;
+    --navbar-text: #ffffff;
 }
 
 /* --- Global Reset --- */
@@ -15,8 +24,8 @@
 }
 
 body {
-    background-color: var(--bg-dark);
-    color: white;
+    background-color: var(--page-bg);
+    color: var(--text-color);
     font-family: 'Montserrat', sans-serif;
     line-height: 1.6;
 }
@@ -26,9 +35,9 @@ body {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: #7b74bc(18, 18, 18, 0.8); 
+    background: rgba(15, 75, 182, 0.92); 
     backdrop-filter: blur(15px);
-    border-bottom: 2px solid var(--dark-purple);
+    border-bottom: 2px solid var(--navbar-border);
     padding: 12px 0;
 }
 
@@ -44,7 +53,7 @@ body {
 .nav-brand {
     font-size: 1.5rem;
     font-weight: 800;
-    color: var(--primary-purple);
+    color: var(--navbar-text);
     text-decoration: none;
     display: flex;
     align-items: center;
@@ -60,7 +69,7 @@ body {
 
 .nav-links a {
     text-decoration: none;
-    color: #efefef;
+    color: var(--navbar-text);
     font-size: 0.85rem;
     font-weight: 600;
     transition: color 0.3s;
@@ -90,12 +99,12 @@ body {
 .explore-header h1 {
     font-size: clamp(2rem, 8vw, 3.5rem);
     font-weight: 800;
-    color: var(--primary-purple);
+    color: var(--text-color);
     text-shadow: 0 0 15px rgba(162, 155, 254, 0.3);
 }
 
 .explore-header p {
-    color: #bbb;
+    color: var(--text-color);
     font-size: 1.1rem;
 }
 
@@ -111,7 +120,7 @@ body {
     background: var(--card-bg);
     border-radius: 20px;
     overflow: hidden;
-    border: 1px solid #333;
+    border: 1px solid var(--card-border);
     transition: all 0.4s ease;
     display: flex;
     flex-direction: column;
@@ -119,8 +128,8 @@ body {
 
 .explore-card:hover {
     transform: translateY(-10px);
-    border-color: var(--primary-purple);
-    box-shadow: 0 10px 30px rgba(108, 92, 231, 0.2);
+    border-color: var(--navbar-bg);
+    box-shadow: 0 10px 30px rgba(15, 75, 182, 0.18);
 }
 
 /* Fix for varied picture sizes */
@@ -148,13 +157,13 @@ body {
 
 .card-content h2 {
     font-size: 1.3rem;
-    color: var(--primary-purple);
+    color: var(--text-color);
     margin-bottom: 12px;
 }
 
 .card-content p {
     font-size: 0.9rem;
-    color: #ccc;
+    color: var(--text-color);
     line-height: 1.5;
 }
 

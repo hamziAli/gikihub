@@ -1,6 +1,22 @@
 /* ===================================================
    1. GLOBAL RESETS & FONTS
    =================================================== */
+:root {
+    --page-bg: #f8fbff;
+    --surface: #eef4ff;
+    --surface-strong: #dbe9ff;
+    --text-color: #0f4bb6;
+    --navbar-bg: #0f4bb6;
+    --navbar-border: rgba(15, 75, 182, 0.35);
+    --card-bg: rgba(15, 75, 182, 0.08);
+    --card-border: rgba(15, 75, 182, 0.2);
+    --card-hover: rgba(15, 75, 182, 0.14);
+    --accent-gold: #d4af37;
+    --button-bg: #0f4bb6;
+    --button-hover: #0b3d91;
+    --navbar-text: #ffffff;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -9,8 +25,8 @@
 
 body {
     font-family: 'Montserrat', sans-serif;
-    background-color: #1a1a1a; /* Matches your dashboard background */
-    color: #ffffff;
+    background-color: var(--page-bg);
+    color: var(--text-color);
     line-height: 1.6;
 }
 
@@ -25,8 +41,8 @@ body {
     padding: 8px 50px; 
     display: flex;
     align-items: center;
-    background-color: #7b74bc; /* Matches your brand purple */
-    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    background-color: var(--navbar-bg); /* Matches your brand blue */
+    border-bottom: 1px solid rgba(15, 75, 182, 0.2);
     z-index: 1000;
     /* Added height limit to keep it consistent */
     height: 60px; 
@@ -44,7 +60,7 @@ body {
 .nav-brand {
     font-size: 1.4rem; /* Slightly smaller font */
     font-weight: 800;
-    color: #ffffff;
+    color: var(--navbar-text);
     text-decoration: none;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -57,7 +73,7 @@ body {
 }
 
 .nav-links a {
-    color: #ffffff;
+    color: var(--navbar-text);
     text-decoration: none;
     font-weight: 700;
     font-size: 0.85rem; /* Smaller font for a professional feel */
@@ -88,12 +104,12 @@ body {
 .mess-header h1 {
     font-size: 3.2rem;
     font-weight: 800;
-    color: #ffffff;
+    color: var(--text-color);
     margin-bottom: 12px;
 }
 
 .mess-header p {
-    color: #b3b3b3;
+    color: var(--text-color);
     font-size: 1.1rem;
     letter-spacing: 0.5px;
 }
@@ -103,8 +119,9 @@ body {
    =================================================== */
 .day-card {
     background: rgba(255, 255, 255, 0.05); /* Semi-transparent glass look */
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(15, 75, 182, 0.3);
     border-radius: 25px;
+    color: var(--text-color);
     
     /* Internal Spacing: Makes the cards big like "Social Events" */
     padding: 50px 40px; 
@@ -129,7 +146,7 @@ body {
    5. MEAL LIST SPACING (When a day is clicked)
    =================================================== */
 .meal-label {
-    color: #7b74bc;
+    color: var(--text-color);
     font-weight: 800;
     font-size: 1.5rem;
     
@@ -137,15 +154,16 @@ body {
     margin-top: 60px; 
     margin-bottom: 25px;
     
-    border-left: 6px solid #7b74bc;
+    border-left: 6px solid var(--text-color);
     padding-left: 20px;
     text-transform: uppercase;
 }
 
 .food-item {
     background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(15, 75, 182, 0.2);
     border-radius: 20px;
+    color: var(--text-color);
     
     /* Internal Spacing for food items */
     padding: 30px; 
@@ -170,9 +188,9 @@ body {
 }
 
 .rate-select {
-    background: #252525;
-    color: #7b74bc;
-    border: 2px solid #7b74bc;
+    background: var(--surface);
+    color: var(--text-color);
+    border: 2px solid var(--text-color);
     border-radius: 12px;
     padding: 10px 18px;
     font-weight: 800;
@@ -196,7 +214,7 @@ body {
 }
 
 .back-pill {
-    background: #7b74bc;
+    background: var(--navbar-bg);
     color: white;
     border: none;
     padding: 18px 60px;
@@ -205,7 +223,7 @@ body {
     font-size: 1.1rem;
     cursor: pointer;
     transition: 0.4s;
-    box-shadow: 0 10px 20px rgba(123, 116, 188, 0.2);
+    box-shadow: 0 10px 20px rgba(15, 75, 182, 0.2);
 }
 
 .back-pill:hover {
