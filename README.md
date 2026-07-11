@@ -1,36 +1,32 @@
-# Student Platform 🎓
+# GIKI-HUB 💜
 
-A comprehensive student platform connecting academic resources, collaboration tools, and community engagement. This platform serves as a centralized hub designed to streamline the student experience, foster collaboration, and enhance networking.
+GIKI-HUB is an all-access digital portal designed for students to navigate campus life at GIKI effortlessly. Built using modern frontend technologies, it brings together essential student services, campus navigation, local dining menus, transport links, and an interactive community-driven social event manager under a single dashboard with full dark mode support.
 
----
+## 🚀 Features
 
-## 🚀 Key Features
+- **Campus Dashboard:** A centralized menu system connecting students to all available utilities and portals.
+- **Dynamic Mess Menu & Crowd-Sourced Ratings:** - Displays structured breakfast, lunch, and dinner menus for the entire week.
+  - Features an interactive rating module (1–10) allowing students to rate individual dishes, updating average scores instantly.
+- **Social Events & Submission Queue:** A community-centric module for upcoming events, campus society updates, and concerts.
+- **Admin Approval Panel:** Secure administrative verification system backed by credential validation to moderate student-submitted events before pushing them live.
+- **Explore GIKI:** An information hub showcasing campus landmarks, hotspots, libraries, and trails alongside an embedded map.
+- **Theme Engine:** Persistent native CSS variables configuration allowing fluid transitions between light and custom dark theme settings.
 
-* **Centralized Academic Resource Management:** Organize, track, and access your course materials, notes, and academic deadlines all in one place.
-* **Community Collaboration Tools:** Work seamlessly with peers on group projects, study sessions, and extracurricular activities.
-* **Student Networking Features:** Connect with classmates, alumni, and mentors to build your professional and academic network.
-* **Resource Sharing & Discovery:** Upload, share, and discover valuable study guides, past papers, and helpful learning materials.
+## 📁 Project Architecture
 
----
+Based on the repository layout, the project structure is organized as follows:
 
-## 🛠️ Tech Stack (Suggested)
-
-* **Frontend:** React.js / Next.js / Vue.js
-* **Backend:** Node.js (Express) / Python (Django/FastAPI)
-* **Database:** PostgreSQL / MongoDB
-* **Authentication:** OAuth 2.0 / JWT
-
----
-
-## 📦 Getting Started
-
-To get a local copy up and running, follow these simple steps.
-
-### Prerequisites
-* Node.js (v18 or higher)
-* npm or yarn
-
-### Installation
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/your-username/student-platform.git](https://github.com/your-username/student-platform.git)
+```text
+gikihub/
+├── index.html            # Main landing page & hero section
+├── main_menu.html        # Centralized hub/dashboard portal
+├── mess.html             # Mess view interface
+├── explore.html          # Campus exploration and map showcase
+├── admin.html            # Admin approval queue panel
+├── theme.js              # Theme engine managing dark/light modes
+├── mess.js               # Dynamic week-menu and crowd rating logic
+├── admin.js              # Password protection and queue persistence layer
+├── style.css             # Core global UI framework and navbar layouts
+├── mess-style.css        # Interactive rating cards & meal alignment grids
+├── explore-style.css     # Structural cards and layout configurations for locations
+└── details.css           # Grid systems and utilities layout
